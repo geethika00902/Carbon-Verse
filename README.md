@@ -120,7 +120,4 @@ Once your footprint is calculated, the app estimates how many trees you need to 
 
 ---
 
-## 📂 Repository
 
-Explore the full source code and contribute to the project:  
-👉 [https://github.com/loukhyachundi/CarbonVerse](https://github.com/loukhyachundi/CarbonVerse)
